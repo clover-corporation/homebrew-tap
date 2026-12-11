@@ -2,7 +2,7 @@
 class Cocoa < Formula
   desc "Command-line client for the COCOA (cocoa-call.com) API"
   homepage "https://cocoa-call.com/developers/docs/api"
-  version "0.2.0"
+  version "0.3.0"
   # All rights reserved (LICENSE in this tap), which SPDX has no identifier for. The binary also
   # contains code under other licences, whose notices are in THIRD_PARTY_NOTICES in the archive and
   # in this tap.
@@ -10,23 +10,23 @@ class Cocoa < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/clover-corporation/homebrew-tap/releases/download/v0.2.0/cocoa_0.2.0_darwin_arm64.tar.gz"
-      sha256 "ab945217cf6292650addc7b10f6f2105fd02de31f262f7d1c7dcdf6c5f79c0ea"
+      url "https://github.com/clover-corporation/homebrew-tap/releases/download/v0.3.0/cocoa_0.3.0_darwin_arm64.tar.gz"
+      sha256 "e62f300f7849847c17ddcf38e5e4dbf314164260a414ca089ba3e58fdcc1be33"
     end
     on_intel do
-      url "https://github.com/clover-corporation/homebrew-tap/releases/download/v0.2.0/cocoa_0.2.0_darwin_amd64.tar.gz"
-      sha256 "ccdf59ef57267ce76f14c506a591fbb6dec193ab88301641e4275ce15a57d501"
+      url "https://github.com/clover-corporation/homebrew-tap/releases/download/v0.3.0/cocoa_0.3.0_darwin_amd64.tar.gz"
+      sha256 "e4aef6a71e528bd3c0e27d5fd2b097487377d9642b981562f1cb66c4dd69938b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/clover-corporation/homebrew-tap/releases/download/v0.2.0/cocoa_0.2.0_linux_arm64.tar.gz"
-      sha256 "796c2633b6b4260a6e0244eccc4d8cea602b121be7bdd45fae83d3516d6cb518"
+      url "https://github.com/clover-corporation/homebrew-tap/releases/download/v0.3.0/cocoa_0.3.0_linux_arm64.tar.gz"
+      sha256 "ceb760268b52c1694706c1f83f2cf06b12ab21eef07a1fc5360655a9ca9d0530"
     end
     on_intel do
-      url "https://github.com/clover-corporation/homebrew-tap/releases/download/v0.2.0/cocoa_0.2.0_linux_amd64.tar.gz"
-      sha256 "02973c75e6a56c551ede18a8157736253b0f4edd86c382c7f8d636a11ace833c"
+      url "https://github.com/clover-corporation/homebrew-tap/releases/download/v0.3.0/cocoa_0.3.0_linux_amd64.tar.gz"
+      sha256 "9e64c456b3c866be0b60b555fb0424f2e340b7d1aa0109b2f3d614a33937f43c"
     end
   end
 
